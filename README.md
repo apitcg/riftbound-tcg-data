@@ -1,4 +1,4 @@
-# Pokémon TCG Data
+# Riftbound TCG Data
 
 ## TODO
 
