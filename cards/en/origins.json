@@ -1,6 +1,6 @@
 [
   {
-    "id": "origins-null",
+    "id": "origins-booster-1",
     "number": null,
     "code": null,
     "name": "Origins - Booster Pack",
@@ -34,7 +34,7 @@
     "modifiedOn": "2025-07-02T17:55:06.283"
   },
   {
-    "id": "origins-null",
+    "id": "origins-booster-2",
     "number": null,
     "code": null,
     "name": "Origins - Booster Display",
@@ -68,7 +68,7 @@
     "modifiedOn": "2025-06-13T15:11:57.81"
   },
   {
-    "id": "origins-null",
+    "id": "origins-booster-3",
     "number": null,
     "code": null,
     "name": "Origins - Booster Display Case",
@@ -102,7 +102,7 @@
     "modifiedOn": "2025-06-13T15:17:31.887"
   },
   {
-    "id": "origins-null",
+    "id": "origins-champion-deck-jinx",
     "number": null,
     "code": null,
     "name": "Origins - Champion Deck (Jinx)",
@@ -136,7 +136,7 @@
     "modifiedOn": "2025-06-13T15:12:52.363"
   },
   {
-    "id": "origins-null",
+    "id": "origins-champion-deck-jinx-display",
     "number": null,
     "code": null,
     "name": "Origins - Champion Deck (Jinx) Display",
@@ -170,7 +170,7 @@
     "modifiedOn": "2025-06-13T15:13:05.803"
   },
   {
-    "id": "origins-null",
+    "id": "origins-champion-deck-viktor-display",
     "number": null,
     "code": null,
     "name": "Origins - Champion Deck (Viktor) Display",
@@ -204,7 +204,7 @@
     "modifiedOn": "2025-06-13T15:15:38.16"
   },
   {
-    "id": "origins-null",
+    "id": "origins-champion-deck-viktor",
     "number": null,
     "code": null,
     "name": "Origins - Champion Deck (Viktor)",
@@ -238,7 +238,7 @@
     "modifiedOn": "2025-06-13T15:15:22.397"
   },
   {
-    "id": "origins-null",
+    "id": "origins-champion-deck-lee-sin",
     "number": null,
     "code": null,
     "name": "Origins - Champion Deck (Lee Sin)",
@@ -272,7 +272,7 @@
     "modifiedOn": "2025-06-13T15:14:51.19"
   },
   {
-    "id": "origins-null",
+    "id": "origins-champion-deck-lee-sin-display",
     "number": null,
     "code": null,
     "name": "Origins - Champion Deck (Lee Sin) Display",
@@ -306,7 +306,7 @@
     "modifiedOn": "2025-06-13T16:12:50.277"
   },
   {
-    "id": "origins-null",
+    "id": "origins-sleeved-booster-pack",
     "number": null,
     "code": null,
     "name": "Origins - Sleeved Booster Pack",
@@ -340,7 +340,7 @@
     "modifiedOn": "2025-06-13T15:16:57.743"
   },
   {
-    "id": "origins-null",
+    "id": "origins-proving-grounds-box-set",
     "number": null,
     "code": null,
     "name": "Origins - Proving Grounds Box Set",
@@ -374,7 +374,7 @@
     "modifiedOn": "2025-06-13T15:15:56.887"
   },
   {
-    "id": "origins-001/298",
+    "id": "origins-001",
     "number": "001/298",
     "code": "001/298",
     "name": "Blazing Scorcher",
@@ -408,7 +408,7 @@
     "modifiedOn": "2025-09-09T18:03:33.393"
   },
   {
-    "id": "origins-002/298",
+    "id": "origins-002",
     "number": "002/298",
     "code": "002/298",
     "name": "Brazen Buccaneer",
@@ -442,7 +442,7 @@
     "modifiedOn": "2025-09-09T18:04:01.137"
   },
   {
-    "id": "origins-003/298",
+    "id": "origins-003",
     "number": "003/298",
     "code": "003/298",
     "name": "Chemtech Enforcer",
@@ -476,7 +476,7 @@
     "modifiedOn": "2025-09-09T18:04:55.62"
   },
   {
-    "id": "origins-004/298",
+    "id": "origins-004",
     "number": "004/298",
     "code": "004/298",
     "name": "Cleave",
@@ -510,7 +510,7 @@
     "modifiedOn": "2025-09-09T18:05:38.103"
   },
   {
-    "id": "origins-005/298",
+    "id": "origins-005",
     "number": "005/298",
     "code": "005/298",
     "name": "Disintegrate",
@@ -544,7 +544,7 @@
     "modifiedOn": "2025-09-09T18:06:03.857"
   },
   {
-    "id": "origins-006/298",
+    "id": "origins-006",
     "number": "006/298",
     "code": "006/298",
     "name": "Flame Chompers",
@@ -578,7 +578,7 @@
     "modifiedOn": "2025-09-09T18:07:07.103"
   },
   {
-    "id": "origins-007/298",
+    "id": "origins-007",
     "number": "007/298",
     "code": "007/298",
     "name": "Fury Rune",
@@ -612,7 +612,7 @@
     "modifiedOn": "2025-09-09T18:07:56.517"
   },
   {
-    "id": "origins-007a/298",
+    "id": "origins-007a",
     "number": "007a/298",
     "code": "007a/298",
     "name": "Fury Rune (Alternate Art)",
@@ -646,7 +646,7 @@
     "modifiedOn": "2025-09-09T18:08:10.013"
   },
   {
-    "id": "origins-008/298",
+    "id": "origins-008",
     "number": "008/298",
     "code": "008/298",
     "name": "Get Excited!",
@@ -680,7 +680,7 @@
     "modifiedOn": "2025-09-09T18:08:37.737"
   },
   {
-    "id": "origins-009/298",
+    "id": "origins-009",
     "number": "009/298",
     "code": "009/298",
     "name": "Hextech Ray",
@@ -714,7 +714,7 @@
     "modifiedOn": "2025-09-09T18:09:18.72"
   },
   {
-    "id": "origins-010/298",
+    "id": "origins-010",
     "number": "010/298",
     "code": "010/298",
     "name": "Legion Rearguard",
@@ -748,7 +748,7 @@
     "modifiedOn": "2025-09-09T18:09:50.37"
   },
   {
-    "id": "origins-011/298",
+    "id": "origins-011",
     "number": "011/298",
     "code": "011/298",
     "name": "Magma Wurm",
@@ -782,7 +782,7 @@
     "modifiedOn": "2025-09-09T18:12:26.08"
   },
   {
-    "id": "origins-012/298",
+    "id": "origins-012",
     "number": "012/298",
     "code": "012/298",
     "name": "Noxus Hopeful",
@@ -816,7 +816,7 @@
     "modifiedOn": "2025-09-09T18:12:55.057"
   },
   {
-    "id": "origins-013/298",
+    "id": "origins-013",
     "number": "013/298",
     "code": "013/298",
     "name": "Pouty Poro",
@@ -850,7 +850,7 @@
     "modifiedOn": "2025-09-09T18:13:21.723"
   },
   {
-    "id": "origins-014/298",
+    "id": "origins-014",
     "number": "014/298",
     "code": "014/298",
     "name": "Sky Splitter",
@@ -884,7 +884,7 @@
     "modifiedOn": "2025-09-09T17:52:13.217"
   },
   {
-    "id": "origins-015/298",
+    "id": "origins-015",
     "number": "015/298",
     "code": "015/298",
     "name": "Captain Farron",
@@ -918,7 +918,7 @@
     "modifiedOn": "2025-09-09T18:14:19.69"
   },
   {
-    "id": "origins-016/298",
+    "id": "origins-016",
     "number": "016/298",
     "code": "016/298",
     "name": "Dangerous Duo",
@@ -952,7 +952,7 @@
     "modifiedOn": "2025-09-09T18:15:04.66"
   },
   {
-    "id": "origins-017/298",
+    "id": "origins-017",
     "number": "017/298",
     "code": "017/298",
     "name": "Iron Ballista",
@@ -986,7 +986,7 @@
     "modifiedOn": "2025-09-09T18:15:33.99"
   },
   {
-    "id": "origins-018/298",
+    "id": "origins-018",
     "number": "018/298",
     "code": "018/298",
     "name": "Noxus Saboteur",
@@ -1020,7 +1020,7 @@
     "modifiedOn": "2025-09-09T18:16:01.407"
   },
   {
-    "id": "origins-019/298",
+    "id": "origins-019",
     "number": "019/298",
     "code": "019/298",
     "name": "Raging Soul",
@@ -1054,7 +1054,7 @@
     "modifiedOn": "2025-09-09T18:16:28.387"
   },
   {
-    "id": "origins-020/298",
+    "id": "origins-020",
     "number": "020/298",
     "code": "020/298",
     "name": "Scrapyard Champion",
@@ -1088,7 +1088,7 @@
     "modifiedOn": "2025-09-09T18:17:01.613"
   },
   {
-    "id": "origins-021/298",
+    "id": "origins-021",
     "number": "021/298",
     "code": "021/298",
     "name": "Sun Disc",
@@ -1122,7 +1122,7 @@
     "modifiedOn": "2025-09-09T18:18:20.993"
   },
   {
-    "id": "origins-022/298",
+    "id": "origins-022",
     "number": "022/298",
     "code": "022/298",
     "name": "Thermo Beam",
@@ -1156,7 +1156,7 @@
     "modifiedOn": "2025-09-09T18:18:41.543"
   },
   {
-    "id": "origins-023/298",
+    "id": "origins-023",
     "number": "023/298",
     "code": "023/298",
     "name": "Unlicensed Armory",
@@ -1190,7 +1190,7 @@
     "modifiedOn": "2025-09-09T18:19:06.27"
   },
   {
-    "id": "origins-024/298",
+    "id": "origins-024",
     "number": "024/298",
     "code": "024/298",
     "name": "Void Seeker",
@@ -1224,7 +1224,7 @@
     "modifiedOn": "2025-09-09T18:19:29.583"
   },
   {
-    "id": "origins-025/298",
+    "id": "origins-025",
     "number": "025/298",
     "code": "025/298",
     "name": "Blind Fury",
@@ -1258,7 +1258,7 @@
     "modifiedOn": "2025-09-09T18:20:52.89"
   },
   {
-    "id": "origins-026/298",
+    "id": "origins-026",
     "number": "026/298",
     "code": "026/298",
     "name": "Brynhir Thundersong",
@@ -1292,7 +1292,7 @@
     "modifiedOn": "2025-09-09T18:21:02.993"
   },
   {
-    "id": "origins-027/298",
+    "id": "origins-027",
     "number": "027/298",
     "code": "027/298",
     "name": "Darius - Trifarian",
@@ -1326,7 +1326,7 @@
     "modifiedOn": "2025-09-09T18:21:14.717"
   },
   {
-    "id": "origins-027a/298",
+    "id": "origins-027a",
     "number": "027a/298",
     "code": "027a/298",
     "name": "Darius - Trifarian (Alternate Art)",
@@ -1360,7 +1360,7 @@
     "modifiedOn": "2025-09-09T18:21:27.247"
   },
   {
-    "id": "origins-028/298",
+    "id": "origins-028",
     "number": "028/298",
     "code": "028/298",
     "name": "Draven - Showboat",
@@ -1394,7 +1394,7 @@
     "modifiedOn": "2025-09-09T18:21:39.083"
   },
   {
-    "id": "origins-029/298",
+    "id": "origins-029",
     "number": "029/298",
     "code": "029/298",
     "name": "Falling Star",
@@ -1428,7 +1428,7 @@
     "modifiedOn": "2025-09-09T18:21:50.947"
   },
   {
-    "id": "origins-030/298",
+    "id": "origins-030",
     "number": "030/298",
     "code": "030/298",
     "name": "Jinx - Demolitionist",
@@ -1462,7 +1462,7 @@
     "modifiedOn": "2025-09-09T18:22:06.083"
   },
   {
-    "id": "origins-030a/298",
+    "id": "origins-030a",
     "number": "030a/298",
     "code": "030a/298",
     "name": "Jinx - Demolitionist (Alternate Art)",
@@ -1496,7 +1496,7 @@
     "modifiedOn": "2025-09-09T18:22:19.057"
   },
   {
-    "id": "origins-031/298",
+    "id": "origins-031",
     "number": "031/298",
     "code": "031/298",
     "name": "Raging Firebrand",
@@ -1530,7 +1530,7 @@
     "modifiedOn": "2025-09-09T18:23:07.14"
   },
   {
-    "id": "origins-032/298",
+    "id": "origins-032",
     "number": "032/298",
     "code": "032/298",
     "name": "Ravenborn Tome",
@@ -1564,7 +1564,7 @@
     "modifiedOn": "2025-09-09T18:23:17.057"
   },
   {
-    "id": "origins-033/298",
+    "id": "origins-033",
     "number": "033/298",
     "code": "033/298",
     "name": "Shakedown",
@@ -1598,7 +1598,7 @@
     "modifiedOn": "2025-09-09T18:23:27.22"
   },
   {
-    "id": "origins-034/298",
+    "id": "origins-034",
     "number": "034/298",
     "code": "034/298",
     "name": "Tryndamere - Barbarian",
@@ -1632,7 +1632,7 @@
     "modifiedOn": "2025-09-09T18:23:39.57"
   },
   {
-    "id": "origins-035/298",
+    "id": "origins-035",
     "number": "035/298",
     "code": "035/298",
     "name": "Vayne - Hunter",
@@ -1666,7 +1666,7 @@
     "modifiedOn": "2025-09-09T18:23:50.613"
   },
   {
-    "id": "origins-036/298",
+    "id": "origins-036",
     "number": "036/298",
     "code": "036/298",
     "name": "Vi - Destructive",
@@ -1700,7 +1700,7 @@
     "modifiedOn": "2025-09-09T18:24:00.27"
   },
   {
-    "id": "origins-037/298",
+    "id": "origins-037",
     "number": "037/298",
     "code": "037/298",
     "name": "Immortal Phoenix",
@@ -1734,7 +1734,7 @@
     "modifiedOn": "2025-09-09T18:24:10.177"
   },
   {
-    "id": "origins-038/298",
+    "id": "origins-038",
     "number": "038/298",
     "code": "038/298",
     "name": "Kadregrin the Infernal",
@@ -1768,7 +1768,7 @@
     "modifiedOn": "2025-09-09T18:24:22.943"
   },
   {
-    "id": "origins-039/298",
+    "id": "origins-039",
     "number": "039/298",
     "code": "039/298",
     "name": "Kai'Sa - Survivor",
@@ -1802,7 +1802,7 @@
     "modifiedOn": "2025-09-09T18:24:40.65"
   },
   {
-    "id": "origins-039a/298",
+    "id": "origins-039a",
     "number": "039a/298",
     "code": "039a/298",
     "name": "Kai'Sa - Survivor (Alternate Art)",
@@ -1836,7 +1836,7 @@
     "modifiedOn": "2025-09-09T18:24:51.287"
   },
   {
-    "id": "origins-040/298",
+    "id": "origins-040",
     "number": "040/298",
     "code": "040/298",
     "name": "Seal of Rage",
@@ -1870,7 +1870,7 @@
     "modifiedOn": "2025-09-09T18:25:00.83"
   },
   {
-    "id": "origins-041/298",
+    "id": "origins-041",
     "number": "041/298",
     "code": "041/298",
     "name": "Volibear - Furious",
@@ -1904,7 +1904,7 @@
     "modifiedOn": "2025-09-09T18:26:15.393"
   },
   {
-    "id": "origins-041a/298",
+    "id": "origins-041a",
     "number": "041a/298",
     "code": "041a/298",
     "name": "Volibear - Furious (Alternate Art)",
@@ -1938,7 +1938,7 @@
     "modifiedOn": "2025-09-09T18:26:25.62"
   },
   {
-    "id": "origins-042/298",
+    "id": "origins-042",
     "number": "042/298",
     "code": "042/298",
     "name": "Calm Rune",
@@ -1972,7 +1972,7 @@
     "modifiedOn": "2025-09-09T18:26:34.813"
   },
   {
-    "id": "origins-042a/298",
+    "id": "origins-042a",
     "number": "042a/298",
     "code": "042a/298",
     "name": "Calm Rune (Alternate Art)",
@@ -2006,7 +2006,7 @@
     "modifiedOn": "2025-09-09T18:26:43.44"
   },
   {
-    "id": "origins-043/298",
+    "id": "origins-043",
     "number": "043/298",
     "code": "043/298",
     "name": "Charm",
@@ -2040,7 +2040,7 @@
     "modifiedOn": "2025-09-09T18:26:53.047"
   },
   {
-    "id": "origins-044/298",
+    "id": "origins-044",
     "number": "044/298",
     "code": "044/298",
     "name": "Clockwork Keeper",
@@ -2074,7 +2074,7 @@
     "modifiedOn": "2025-09-09T18:27:03.72"
   },
   {
-    "id": "origins-045/298",
+    "id": "origins-045",
     "number": "045/298",
     "code": "045/298",
     "name": "Defy",
@@ -2108,7 +2108,7 @@
     "modifiedOn": "2025-09-09T18:27:13.793"
   },
   {
-    "id": "origins-046/298",
+    "id": "origins-046",
     "number": "046/298",
     "code": "046/298",
     "name": "En Garde",
@@ -2142,7 +2142,7 @@
     "modifiedOn": "2025-09-09T18:27:22.65"
   },
   {
-    "id": "origins-047/298",
+    "id": "origins-047",
     "number": "047/298",
     "code": "047/298",
     "name": "Find Your Center",
@@ -2176,7 +2176,7 @@
     "modifiedOn": "2025-09-09T18:27:33.49"
   },
   {
-    "id": "origins-048/298",
+    "id": "origins-048",
     "number": "048/298",
     "code": "048/298",
     "name": "Meditation",
@@ -2210,7 +2210,7 @@
     "modifiedOn": "2025-09-09T18:27:43.36"
   },
   {
-    "id": "origins-049/298",
+    "id": "origins-049",
     "number": "049/298",
     "code": "049/298",
     "name": "Playful Phantom",
@@ -2244,7 +2244,7 @@
     "modifiedOn": "2025-09-09T18:27:55.67"
   },
   {
-    "id": "origins-050/298",
+    "id": "origins-050",
     "number": "050/298",
     "code": "050/298",
     "name": "Rune Prison",
@@ -2278,7 +2278,7 @@
     "modifiedOn": "2025-09-09T18:28:05.947"
   },
   {
-    "id": "origins-051/298",
+    "id": "origins-051",
     "number": "051/298",
     "code": "051/298",
     "name": "Solari Shieldbearer",
@@ -2312,7 +2312,7 @@
     "modifiedOn": "2025-09-09T18:28:16.353"
   },
   {
-    "id": "origins-052/298",
+    "id": "origins-052",
     "number": "052/298",
     "code": "052/298",
     "name": "Stalwart Poro",
@@ -2346,7 +2346,7 @@
     "modifiedOn": "2025-09-09T18:28:25.437"
   },
   {
-    "id": "origins-053/298",
+    "id": "origins-053",
     "number": "053/298",
     "code": "053/298",
     "name": "Stand United",
@@ -2380,7 +2380,7 @@
     "modifiedOn": "2025-09-09T18:28:34.993"
   },
   {
-    "id": "origins-054/298",
+    "id": "origins-054",
     "number": "054/298",
     "code": "054/298",
     "name": "Sunlit Guardian",
@@ -2414,7 +2414,7 @@
     "modifiedOn": "2025-09-09T18:28:44.96"
   },
   {
-    "id": "origins-055/298",
+    "id": "origins-055",
     "number": "055/298",
     "code": "055/298",
     "name": "Wielder of Water",
@@ -2448,7 +2448,7 @@
     "modifiedOn": "2025-09-09T18:28:55.687"
   },
   {
-    "id": "origins-056/298",
+    "id": "origins-056",
     "number": "056/298",
     "code": "056/298",
     "name": "Adaptatron",
@@ -2482,7 +2482,7 @@
     "modifiedOn": "2025-09-09T18:29:06.01"
   },
   {
-    "id": "origins-057/298",
+    "id": "origins-057",
     "number": "057/298",
     "code": "057/298",
     "name": "Block",
@@ -2516,7 +2516,7 @@
     "modifiedOn": "2025-09-09T18:29:15.577"
   },
   {
-    "id": "origins-058/298",
+    "id": "origins-058",
     "number": "058/298",
     "code": "058/298",
     "name": "Discipline",
@@ -2550,7 +2550,7 @@
     "modifiedOn": "2025-09-09T18:29:26.853"
   },
   {
-    "id": "origins-059/298",
+    "id": "origins-059",
     "number": "059/298",
     "code": "059/298",
     "name": "Eclipse Herald",
@@ -2584,7 +2584,7 @@
     "modifiedOn": "2025-09-09T18:29:42.453"
   },
   {
-    "id": "origins-060/298",
+    "id": "origins-060",
     "number": "060/298",
     "code": "060/298",
     "name": "Mask of Foresight",
@@ -2618,7 +2618,7 @@
     "modifiedOn": "2025-09-09T18:29:55.55"
   },
   {
-    "id": "origins-061/298",
+    "id": "origins-061",
     "number": "061/298",
     "code": "061/298",
     "name": "Poro Herder",
@@ -2652,7 +2652,7 @@
     "modifiedOn": "2025-09-09T18:31:12.537"
   },
   {
-    "id": "origins-062/298",
+    "id": "origins-062",
     "number": "062/298",
     "code": "062/298",
     "name": "Reinforce",
@@ -2686,7 +2686,7 @@
     "modifiedOn": "2025-09-09T18:31:21.79"
   },
   {
-    "id": "origins-063/298",
+    "id": "origins-063",
     "number": "063/298",
     "code": "063/298",
     "name": "Spirit's Refuge",
@@ -2720,7 +2720,7 @@
     "modifiedOn": "2025-09-09T18:31:32.433"
   },
   {
-    "id": "origins-064/298",
+    "id": "origins-064",
     "number": "064/298",
     "code": "064/298",
     "name": "Wind Wall",
@@ -2754,7 +2754,7 @@
     "modifiedOn": "2025-09-09T18:31:42.213"
   },
   {
-    "id": "origins-065/298",
+    "id": "origins-065",
     "number": "065/298",
     "code": "065/298",
     "name": "Wizened Elder",
@@ -2788,7 +2788,7 @@
     "modifiedOn": "2025-09-09T18:31:51.727"
   },
   {
-    "id": "origins-066/298",
+    "id": "origins-066",
     "number": "066/298",
     "code": "066/298",
     "name": "Ahri - Alluring",
@@ -2822,7 +2822,7 @@
     "modifiedOn": "2025-09-09T18:32:05.37"
   },
   {
-    "id": "origins-066a/298",
+    "id": "origins-066a",
     "number": "066a/298",
     "code": "066a/298",
     "name": "Ahri - Alluring (Alternate Art)",
@@ -2856,7 +2856,7 @@
     "modifiedOn": "2025-09-09T18:32:16.33"
   },
   {
-    "id": "origins-067/298",
+    "id": "origins-067",
     "number": "067/298",
     "code": "067/298",
     "name": "Blitzcrank - Impassive",
@@ -2890,7 +2890,7 @@
     "modifiedOn": "2025-09-09T18:32:27.23"
   },
   {
-    "id": "origins-068/298",
+    "id": "origins-068",
     "number": "068/298",
     "code": "068/298",
     "name": "Caitlyn - Patrolling",
@@ -2924,7 +2924,7 @@
     "modifiedOn": "2025-09-09T18:32:37.737"
   },
   {
-    "id": "origins-069/298",
+    "id": "origins-069",
     "number": "069/298",
     "code": "069/298",
     "name": "Last Stand",
@@ -2958,7 +2958,7 @@
     "modifiedOn": "2025-09-09T18:32:47.267"
   },
   {
-    "id": "origins-070/298",
+    "id": "origins-070",
     "number": "070/298",
     "code": "070/298",
     "name": "Mageseeker Warden",
@@ -2992,7 +2992,7 @@
     "modifiedOn": "2025-09-09T18:32:55.857"
   },
   {
-    "id": "origins-071/298",
+    "id": "origins-071",
     "number": "071/298",
     "code": "071/298",
     "name": "Party Favors",
@@ -3026,7 +3026,7 @@
     "modifiedOn": "2025-09-09T18:33:06.363"
   },
   {
-    "id": "origins-072/298",
+    "id": "origins-072",
     "number": "072/298",
     "code": "072/298",
     "name": "Solari Shrine",
@@ -3060,7 +3060,7 @@
     "modifiedOn": "2025-09-09T18:33:16.523"
   },
   {
-    "id": "origins-073/298",
+    "id": "origins-073",
     "number": "073/298",
     "code": "073/298",
     "name": "Sona - Harmonious",
@@ -3094,7 +3094,7 @@
     "modifiedOn": "2025-09-09T18:33:37.743"
   },
   {
-    "id": "origins-074/298",
+    "id": "origins-074",
     "number": "074/298",
     "code": "074/298",
     "name": "Taric - Protector",
@@ -3128,7 +3128,7 @@
     "modifiedOn": "2025-09-09T18:33:48.767"
   },
   {
-    "id": "origins-075/298",
+    "id": "origins-075",
     "number": "075/298",
     "code": "075/298",
     "name": "Tasty Faefolk",
@@ -3162,7 +3162,7 @@
     "modifiedOn": "2025-09-09T18:33:59.583"
   },
   {
-    "id": "origins-076/298",
+    "id": "origins-076",
     "number": "076/298",
     "code": "076/298",
     "name": "Yasuo - Remorseful",
@@ -3196,7 +3196,7 @@
     "modifiedOn": "2025-09-09T18:34:10.273"
   },
   {
-    "id": "origins-076a/298",
+    "id": "origins-076a",
     "number": "076a/298",
     "code": "076a/298",
     "name": "Yasuo - Remorseful (Alternate Art)",
@@ -3230,7 +3230,7 @@
     "modifiedOn": "2025-09-09T18:34:22.21"
   },
   {
-    "id": "origins-077/298",
+    "id": "origins-077",
     "number": "077/298",
     "code": "077/298",
     "name": "Zhonya's Hourglass",
@@ -3264,7 +3264,7 @@
     "modifiedOn": "2025-09-09T18:34:32.447"
   },
   {
-    "id": "origins-078/298",
+    "id": "origins-078",
     "number": "078/298",
     "code": "078/298",
     "name": "Lee Sin - Ascetic",
@@ -3298,7 +3298,7 @@
     "modifiedOn": "2025-09-09T18:34:43.19"
   },
   {
-    "id": "origins-078a/298",
+    "id": "origins-078a",
     "number": "078a/298",
     "code": "078a/298",
     "name": "Lee Sin - Ascetic (Alternate Art)",
@@ -3332,7 +3332,7 @@
     "modifiedOn": "2025-09-09T18:34:55.56"
   },
   {
-    "id": "origins-079/298",
+    "id": "origins-079",
     "number": "079/298",
     "code": "079/298",
     "name": "Leona - Zealot",
@@ -3366,7 +3366,7 @@
     "modifiedOn": "2025-09-09T18:35:08.66"
   },
   {
-    "id": "origins-079a/298",
+    "id": "origins-079a",
     "number": "079a/298",
     "code": "079a/298",
     "name": "Leona - Zealot (Alternate Art)",
@@ -3400,7 +3400,7 @@
     "modifiedOn": "2025-09-09T18:35:23.287"
   },
   {
-    "id": "origins-080/298",
+    "id": "origins-080",
     "number": "080/298",
     "code": "080/298",
     "name": "Mystic Reversal",
@@ -3434,7 +3434,7 @@
     "modifiedOn": "2025-09-09T18:35:34.45"
   },
   {
-    "id": "origins-081/298",
+    "id": "origins-081",
     "number": "081/298",
     "code": "081/298",
     "name": "Seal of Focus",
@@ -3468,7 +3468,7 @@
     "modifiedOn": "2025-09-09T18:36:50.293"
   },
   {
-    "id": "origins-082/298",
+    "id": "origins-082",
     "number": "082/298",
     "code": "082/298",
     "name": "Whiteflame Protector",
@@ -3502,7 +3502,7 @@
     "modifiedOn": "2025-09-09T18:37:00.327"
   },
   {
-    "id": "origins-083/298",
+    "id": "origins-083",
     "number": "083/298",
     "code": "083/298",
     "name": "Consult the Past",
@@ -3536,7 +3536,7 @@
     "modifiedOn": "2025-09-09T18:37:08.903"
   },
   {
-    "id": "origins-084/298",
+    "id": "origins-084",
     "number": "084/298",
     "code": "084/298",
     "name": "Eager Apprentice",
@@ -3570,7 +3570,7 @@
     "modifiedOn": "2025-09-09T18:37:17.65"
   },
   {
-    "id": "origins-085/298",
+    "id": "origins-085",
     "number": "085/298",
     "code": "085/298",
     "name": "Falling Comet",
@@ -3604,7 +3604,7 @@
     "modifiedOn": "2025-09-09T18:37:26.017"
   },
   {
-    "id": "origins-086/298",
+    "id": "origins-086",
     "number": "086/298",
     "code": "086/298",
     "name": "Jeweled Colossus",
@@ -3638,7 +3638,7 @@
     "modifiedOn": "2025-09-09T18:37:34.867"
   },
   {
-    "id": "origins-087/298",
+    "id": "origins-087",
     "number": "087/298",
     "code": "087/298",
     "name": "Lecturing Yordle",
@@ -3672,7 +3672,7 @@
     "modifiedOn": "2025-09-09T18:37:43.29"
   },
   {
-    "id": "origins-088/298",
+    "id": "origins-088",
     "number": "088/298",
     "code": "088/298",
     "name": "Mega-Mech",
@@ -3706,7 +3706,7 @@
     "modifiedOn": "2025-09-09T18:37:52.687"
   },
   {
-    "id": "origins-089/298",
+    "id": "origins-089",
     "number": "089/298",
     "code": "089/298",
     "name": "Mind Rune",
@@ -3740,7 +3740,7 @@
     "modifiedOn": "2025-09-09T18:38:01.487"
   },
   {
-    "id": "origins-089a/298",
+    "id": "origins-089a",
     "number": "089a/298",
     "code": "089a/298",
     "name": "Mind Rune (Alternate Art)",
@@ -3774,7 +3774,7 @@
     "modifiedOn": "2025-09-09T18:38:10.807"
   },
   {
-    "id": "origins-090/298",
+    "id": "origins-090",
     "number": "090/298",
     "code": "090/298",
     "name": "Orb of Regret",
@@ -3808,7 +3808,7 @@
     "modifiedOn": "2025-09-09T18:38:20.013"
   },
   {
-    "id": "origins-091/298",
+    "id": "origins-091",
     "number": "091/298",
     "code": "091/298",
     "name": "Pit Crew",
@@ -3842,7 +3842,7 @@
     "modifiedOn": "2025-09-09T18:38:28.827"
   },
   {
-    "id": "origins-092/298",
+    "id": "origins-092",
     "number": "092/298",
     "code": "092/298",
     "name": "Riptide Rex",
@@ -3876,7 +3876,7 @@
     "modifiedOn": "2025-09-09T18:38:37.337"
   },
   {
-    "id": "origins-093/298",
+    "id": "origins-093",
     "number": "093/298",
     "code": "093/298",
     "name": "Smoke Screen",
@@ -3910,7 +3910,7 @@
     "modifiedOn": "2025-09-09T18:38:46.353"
   },
   {
-    "id": "origins-094/298",
+    "id": "origins-094",
     "number": "094/298",
     "code": "094/298",
     "name": "Sprite Call",
@@ -3944,7 +3944,7 @@
     "modifiedOn": "2025-09-09T18:38:55.727"
   },
   {
-    "id": "origins-095/298",
+    "id": "origins-095",
     "number": "095/298",
     "code": "095/298",
     "name": "Stupefy",
@@ -3978,7 +3978,7 @@
     "modifiedOn": "2025-09-09T18:39:05.13"
   },
   {
-    "id": "origins-096/298",
+    "id": "origins-096",
     "number": "096/298",
     "code": "096/298",
     "name": "Watchful Sentry",
@@ -4012,7 +4012,7 @@
     "modifiedOn": "2025-09-09T18:39:14.76"
   },
   {
-    "id": "origins-097/298",
+    "id": "origins-097",
     "number": "097/298",
     "code": "097/298",
     "name": "Blastcone Fae",
@@ -4046,7 +4046,7 @@
     "modifiedOn": "2025-09-09T18:39:25.65"
   },
   {
-    "id": "origins-098/298",
+    "id": "origins-098",
     "number": "098/298",
     "code": "098/298",
     "name": "Energy Conduit",
@@ -4080,7 +4080,7 @@
     "modifiedOn": "2025-09-09T18:39:35.29"
   },
   {
-    "id": "origins-099/298",
+    "id": "origins-099",
     "number": "099/298",
     "code": "099/298",
     "name": "Garbage Grabber",
@@ -4114,7 +4114,7 @@
     "modifiedOn": "2025-09-09T18:39:46.85"
   },
   {
-    "id": "origins-100/298",
+    "id": "origins-100",
     "number": "100/298",
     "code": "100/298",
     "name": "Gemcraft Seer",
@@ -4148,7 +4148,7 @@
     "modifiedOn": "2025-09-09T18:39:56.47"
   },
   {
-    "id": "origins-101/298",
+    "id": "origins-101",
     "number": "101/298",
     "code": "101/298",
     "name": "Mushroom Pouch",
@@ -4182,7 +4182,7 @@
     "modifiedOn": "2025-09-09T18:41:05.8"
   },
   {
-    "id": "origins-102/298",
+    "id": "origins-102",
     "number": "102/298",
     "code": "102/298",
     "name": "Portal Rescue",
@@ -4216,7 +4216,7 @@
     "modifiedOn": "2025-09-09T18:41:14.62"
   },
   {
-    "id": "origins-103/298",
+    "id": "origins-103",
     "number": "103/298",
     "code": "103/298",
     "name": "Ravenbloom Student",
@@ -4250,7 +4250,7 @@
     "modifiedOn": "2025-09-09T18:41:23.173"
   },
   {
-    "id": "origins-104/298",
+    "id": "origins-104",
     "number": "104/298",
     "code": "104/298",
     "name": "Retreat",
@@ -4284,7 +4284,7 @@
     "modifiedOn": "2025-09-09T18:41:32.4"
   },
   {
-    "id": "origins-105/298",
+    "id": "origins-105",
     "number": "105/298",
     "code": "105/298",
     "name": "Singularity",
@@ -4318,7 +4318,7 @@
     "modifiedOn": "2025-09-09T18:41:46.24"
   },
   {
-    "id": "origins-106/298",
+    "id": "origins-106",
     "number": "106/298",
     "code": "106/298",
     "name": "Sprite Mother",
@@ -4352,7 +4352,7 @@
     "modifiedOn": "2025-09-09T18:41:54.9"
   },
   {
-    "id": "origins-107/298",
+    "id": "origins-107",
     "number": "107/298",
     "code": "107/298",
     "name": "Ava Achiever",
@@ -4386,7 +4386,7 @@
     "modifiedOn": "2025-09-09T18:42:04.27"
   },
   {
-    "id": "origins-108/298",
+    "id": "origins-108",
     "number": "108/298",
     "code": "108/298",
     "name": "Convergent Mutation",
@@ -4420,7 +4420,7 @@
     "modifiedOn": "2025-09-09T18:42:12.69"
   },
   {
-    "id": "origins-109/298",
+    "id": "origins-109",
     "number": "109/298",
     "code": "109/298",
     "name": "Dr. Mundo - Expert",
@@ -4454,7 +4454,7 @@
     "modifiedOn": "2025-09-09T18:42:21.607"
   },
   {
-    "id": "origins-110/298",
+    "id": "origins-110",
     "number": "110/298",
     "code": "110/298",
     "name": "Ekko - Recurrent",
@@ -4488,7 +4488,7 @@
     "modifiedOn": "2025-09-09T18:42:31.617"
   },
   {
-    "id": "origins-111/298",
+    "id": "origins-111",
     "number": "111/298",
     "code": "111/298",
     "name": "Heimerdinger - Inventor",
@@ -4522,7 +4522,7 @@
     "modifiedOn": "2025-09-09T18:42:41.613"
   },
   {
-    "id": "origins-112/298",
+    "id": "origins-112",
     "number": "112/298",
     "code": "112/298",
     "name": "Kai'Sa - Evolutionary",
@@ -4556,7 +4556,7 @@
     "modifiedOn": "2025-09-09T18:42:52.663"
   },
   {
-    "id": "origins-112a/298",
+    "id": "origins-112a",
     "number": "112a/298",
     "code": "112a/298",
     "name": "Kai'Sa - Evolutionary (Alternate Art)",
@@ -4590,7 +4590,7 @@
     "modifiedOn": "2025-09-09T18:43:02.783"
   },
   {
-    "id": "origins-113/298",
+    "id": "origins-113",
     "number": "113/298",
     "code": "113/298",
     "name": "Malzahar - Fanatic",
@@ -4624,7 +4624,7 @@
     "modifiedOn": "2025-09-09T18:43:13.243"
   },
   {
-    "id": "origins-114/298",
+    "id": "origins-114",
     "number": "114/298",
     "code": "114/298",
     "name": "Progress Day",
@@ -4658,7 +4658,7 @@
     "modifiedOn": "2025-09-09T18:43:22.867"
   },
   {
-    "id": "origins-115/298",
+    "id": "origins-115",
     "number": "115/298",
     "code": "115/298",
     "name": "Promising Future",
@@ -4692,7 +4692,7 @@
     "modifiedOn": "2025-09-09T18:43:33.15"
   },
   {
-    "id": "origins-116/298",
+    "id": "origins-116",
     "number": "116/298",
     "code": "116/298",
     "name": "Thousand-Tailed Watcher",
@@ -4726,7 +4726,7 @@
     "modifiedOn": "2025-09-09T18:43:42.887"
   },
   {
-    "id": "origins-117/298",
+    "id": "origins-117",
     "number": "117/298",
     "code": "117/298",
     "name": "Viktor - Innovator",
@@ -4760,7 +4760,7 @@
     "modifiedOn": "2025-09-09T18:43:52.973"
   },
   {
-    "id": "origins-118/298",
+    "id": "origins-118",
     "number": "118/298",
     "code": "118/298",
     "name": "Wraith of Echoes",
@@ -4794,7 +4794,7 @@
     "modifiedOn": "2025-09-09T18:44:10.083"
   },
   {
-    "id": "origins-119/298",
+    "id": "origins-119",
     "number": "119/298",
     "code": "119/298",
     "name": "Ahri - Inquisitive",
@@ -4828,7 +4828,7 @@
     "modifiedOn": "2025-09-09T18:44:32.467"
   },
   {
-    "id": "origins-120/298",
+    "id": "origins-120",
     "number": "120/298",
     "code": "120/298",
     "name": "Seal of Insight",
@@ -4862,7 +4862,7 @@
     "modifiedOn": "2025-09-09T18:45:10.467"
   },
   {
-    "id": "origins-121/298",
+    "id": "origins-121",
     "number": "121/298",
     "code": "121/298",
     "name": "Teemo - Strategist",
@@ -4896,7 +4896,7 @@
     "modifiedOn": "2025-09-09T19:08:07.973"
   },
   {
-    "id": "origins-121a/298",
+    "id": "origins-121a",
     "number": "121a/298",
     "code": "121a/298",
     "name": "Teemo - Strategist (Alternate Art)",
@@ -4930,7 +4930,7 @@
     "modifiedOn": "2025-09-09T19:08:19.97"
   },
   {
-    "id": "origins-122/298",
+    "id": "origins-122",
     "number": "122/298",
     "code": "122/298",
     "name": "Time Warp",
@@ -4964,7 +4964,7 @@
     "modifiedOn": "2025-09-09T19:08:31.8"
   },
   {
-    "id": "origins-123/298",
+    "id": "origins-123",
     "number": "123/298",
     "code": "123/298",
     "name": "Unchecked Power",
@@ -4998,7 +4998,7 @@
     "modifiedOn": "2025-09-09T19:08:42.267"
   },
   {
-    "id": "origins-124/298",
+    "id": "origins-124",
     "number": "124/298",
     "code": "124/298",
     "name": "Arena Bar",
@@ -5032,7 +5032,7 @@
     "modifiedOn": "2025-09-09T19:08:53.9"
   },
   {
-    "id": "origins-125/298",
+    "id": "origins-125",
     "number": "125/298",
     "code": "125/298",
     "name": "Bilgewater Bully",
@@ -5066,7 +5066,7 @@
     "modifiedOn": "2025-09-09T19:09:05.37"
   },
   {
-    "id": "origins-126/298",
+    "id": "origins-126",
     "number": "126/298",
     "code": "126/298",
     "name": "Body Rune",
@@ -5100,7 +5100,7 @@
     "modifiedOn": "2025-09-09T19:09:15.827"
   },
   {
-    "id": "origins-126a/298",
+    "id": "origins-126a",
     "number": "126a/298",
     "code": "126a/298",
     "name": "Body Rune (Alternate Art)",
@@ -5134,7 +5134,7 @@
     "modifiedOn": "2025-09-09T19:09:25.223"
   },
   {
-    "id": "origins-127/298",
+    "id": "origins-127",
     "number": "127/298",
     "code": "127/298",
     "name": "Cannon Barrage",
@@ -5168,7 +5168,7 @@
     "modifiedOn": "2025-09-09T19:09:37.817"
   },
   {
-    "id": "origins-128/298",
+    "id": "origins-128",
     "number": "128/298",
     "code": "128/298",
     "name": "Challenge",
@@ -5202,7 +5202,7 @@
     "modifiedOn": "2025-09-09T19:09:46.717"
   },
   {
-    "id": "origins-129/298",
+    "id": "origins-129",
     "number": "129/298",
     "code": "129/298",
     "name": "Confront",
@@ -5236,7 +5236,7 @@
     "modifiedOn": "2025-09-09T19:09:59.363"
   },
   {
-    "id": "origins-130/298",
+    "id": "origins-130",
     "number": "130/298",
     "code": "130/298",
     "name": "Crackshot Corsair",
@@ -5270,7 +5270,7 @@
     "modifiedOn": "2025-09-09T19:10:08.78"
   },
   {
-    "id": "origins-131/298",
+    "id": "origins-131",
     "number": "131/298",
     "code": "131/298",
     "name": "Dune Drake",
@@ -5304,7 +5304,7 @@
     "modifiedOn": "2025-09-09T19:10:28.407"
   },
   {
-    "id": "origins-132/298",
+    "id": "origins-132",
     "number": "132/298",
     "code": "132/298",
     "name": "First Mate",
@@ -5338,7 +5338,7 @@
     "modifiedOn": "2025-09-09T19:10:40.79"
   },
   {
-    "id": "origins-133/298",
+    "id": "origins-133",
     "number": "133/298",
     "code": "133/298",
     "name": "Flurry of Blades",
@@ -5372,7 +5372,7 @@
     "modifiedOn": "2025-09-09T19:10:51.11"
   },
   {
-    "id": "origins-134/298",
+    "id": "origins-134",
     "number": "134/298",
     "code": "134/298",
     "name": "Mobilize",
@@ -5406,7 +5406,7 @@
     "modifiedOn": "2025-09-09T19:11:00.193"
   },
   {
-    "id": "origins-135/298",
+    "id": "origins-135",
     "number": "135/298",
     "code": "135/298",
     "name": "Pakaa Cub",
@@ -5440,7 +5440,7 @@
     "modifiedOn": "2025-09-09T19:11:10.207"
   },
   {
-    "id": "origins-136/298",
+    "id": "origins-136",
     "number": "136/298",
     "code": "136/298",
     "name": "Pit Rookie",
@@ -5474,7 +5474,7 @@
     "modifiedOn": "2025-09-09T19:11:20.43"
   },
   {
-    "id": "origins-137/298",
+    "id": "origins-137",
     "number": "137/298",
     "code": "137/298",
     "name": "Stormclaw Ursine",
@@ -5508,7 +5508,7 @@
     "modifiedOn": "2025-09-09T19:11:40.393"
   },
   {
-    "id": "origins-138/298",
+    "id": "origins-138",
     "number": "138/298",
     "code": "138/298",
     "name": "Catalyst of Aeons",
@@ -5542,7 +5542,7 @@
     "modifiedOn": "2025-09-09T19:11:50.01"
   },
   {
-    "id": "origins-139/298",
+    "id": "origins-139",
     "number": "139/298",
     "code": "139/298",
     "name": "Cithria of Cloudfield",
@@ -5576,7 +5576,7 @@
     "modifiedOn": "2025-09-09T19:11:59.797"
   },
   {
-    "id": "origins-140/298",
+    "id": "origins-140",
     "number": "140/298",
     "code": "140/298",
     "name": "Herald of Scales",
@@ -5610,7 +5610,7 @@
     "modifiedOn": "2025-09-09T19:12:10.033"
   },
   {
-    "id": "origins-141/298",
+    "id": "origins-141",
     "number": "141/298",
     "code": "141/298",
     "name": "Kinkou Monk",
@@ -5644,7 +5644,7 @@
     "modifiedOn": "2025-09-09T19:13:21.283"
   },
   {
-    "id": "origins-142/298",
+    "id": "origins-142",
     "number": "142/298",
     "code": "142/298",
     "name": "Mountain Drake",
@@ -5678,7 +5678,7 @@
     "modifiedOn": "2025-09-09T19:13:30.997"
   },
   {
-    "id": "origins-143/298",
+    "id": "origins-143",
     "number": "143/298",
     "code": "143/298",
     "name": "Pirate's Haven",
@@ -5712,7 +5712,7 @@
     "modifiedOn": "2025-09-09T19:14:13.733"
   },
   {
-    "id": "origins-144/298",
+    "id": "origins-144",
     "number": "144/298",
     "code": "144/298",
     "name": "Spoils of War",
@@ -5746,7 +5746,7 @@
     "modifiedOn": "2025-09-09T19:14:24.147"
   },
   {
-    "id": "origins-145/298",
+    "id": "origins-145",
     "number": "145/298",
     "code": "145/298",
     "name": "Unyielding Spirit",
@@ -5780,7 +5780,7 @@
     "modifiedOn": "2025-09-09T19:14:33.323"
   },
   {
-    "id": "origins-146/298",
+    "id": "origins-146",
     "number": "146/298",
     "code": "146/298",
     "name": "Wallop",
@@ -5814,7 +5814,7 @@
     "modifiedOn": "2025-09-09T19:14:43.207"
   },
   {
-    "id": "origins-147/298",
+    "id": "origins-147",
     "number": "147/298",
     "code": "147/298",
     "name": "Wildclaw Shaman",
@@ -5848,7 +5848,7 @@
     "modifiedOn": "2025-09-09T19:14:52.41"
   },
   {
-    "id": "origins-148/298",
+    "id": "origins-148",
     "number": "148/298",
     "code": "148/298",
     "name": "Anivia - Primal",
@@ -5882,7 +5882,7 @@
     "modifiedOn": "2025-09-09T19:15:01.963"
   },
   {
-    "id": "origins-149/298",
+    "id": "origins-149",
     "number": "149/298",
     "code": "149/298",
     "name": "Carnivorous Snapvine",
@@ -5916,7 +5916,7 @@
     "modifiedOn": "2025-09-09T19:15:11.097"
   },
   {
-    "id": "origins-150/298",
+    "id": "origins-150",
     "number": "150/298",
     "code": "150/298",
     "name": "Kraken Hunter",
@@ -5950,7 +5950,7 @@
     "modifiedOn": "2025-09-09T19:15:20.067"
   },
   {
-    "id": "origins-151/298",
+    "id": "origins-151",
     "number": "151/298",
     "code": "151/298",
     "name": "Lee Sin - Centered",
@@ -5984,7 +5984,7 @@
     "modifiedOn": "2025-09-09T19:15:30.043"
   },
   {
-    "id": "origins-151a/298",
+    "id": "origins-151a",
     "number": "151a/298",
     "code": "151a/298",
     "name": "Lee Sin - Centered (Alternate Art)",
@@ -6018,7 +6018,7 @@
     "modifiedOn": "2025-09-09T19:15:39.147"
   },
   {
-    "id": "origins-152/298",
+    "id": "origins-152",
     "number": "152/298",
     "code": "152/298",
     "name": "Mistfall",
@@ -6052,7 +6052,7 @@
     "modifiedOn": "2025-09-09T19:15:48.49"
   },
   {
-    "id": "origins-153/298",
+    "id": "origins-153",
     "number": "153/298",
     "code": "153/298",
     "name": "Overt Operation",
@@ -6086,7 +6086,7 @@
     "modifiedOn": "2025-09-09T19:16:01.82"
   },
   {
-    "id": "origins-154/298",
+    "id": "origins-154",
     "number": "154/298",
     "code": "154/298",
     "name": "Primal Strength",
@@ -6120,7 +6120,7 @@
     "modifiedOn": "2025-09-09T17:52:42.22"
   },
   {
-    "id": "origins-155/298",
+    "id": "origins-155",
     "number": "155/298",
     "code": "155/298",
     "name": "Qiyana - Victorious",
@@ -6154,7 +6154,7 @@
     "modifiedOn": "2025-09-09T19:16:32.383"
   },
   {
-    "id": "origins-156/298",
+    "id": "origins-156",
     "number": "156/298",
     "code": "156/298",
     "name": "Sabotage",
@@ -6188,7 +6188,7 @@
     "modifiedOn": "2025-09-09T19:16:42.333"
   },
   {
-    "id": "origins-157/298",
+    "id": "origins-157",
     "number": "157/298",
     "code": "157/298",
     "name": "Udyr - Wildman",
@@ -6222,7 +6222,7 @@
     "modifiedOn": "2025-09-09T19:16:54.617"
   },
   {
-    "id": "origins-158/298",
+    "id": "origins-158",
     "number": "158/298",
     "code": "158/298",
     "name": "Volibear - Imposing",
@@ -6256,7 +6256,7 @@
     "modifiedOn": "2025-09-09T19:17:07.463"
   },
   {
-    "id": "origins-158a/298",
+    "id": "origins-158a",
     "number": "158a/298",
     "code": "158a/298",
     "name": "Volibear - Imposing (Alternate Art)",
@@ -6290,7 +6290,7 @@
     "modifiedOn": "2025-09-09T19:17:19.233"
   },
   {
-    "id": "origins-159/298",
+    "id": "origins-159",
     "number": "159/298",
     "code": "159/298",
     "name": "Warwick - Hunter",
@@ -6324,7 +6324,7 @@
     "modifiedOn": "2025-09-09T19:17:29.86"
   },
   {
-    "id": "origins-160/298",
+    "id": "origins-160",
     "number": "160/298",
     "code": "160/298",
     "name": "Dazzling Aurora",
@@ -6358,7 +6358,7 @@
     "modifiedOn": "2025-09-09T19:17:39.723"
   },
   {
-    "id": "origins-161/298",
+    "id": "origins-161",
     "number": "161/298",
     "code": "161/298",
     "name": "Deadbloom Predator",
@@ -6392,7 +6392,7 @@
     "modifiedOn": "2025-09-09T19:18:39.5"
   },
   {
-    "id": "origins-162/298",
+    "id": "origins-162",
     "number": "162/298",
     "code": "162/298",
     "name": "Miss Fortune - Captain",
@@ -6426,7 +6426,7 @@
     "modifiedOn": "2025-09-09T19:18:50.33"
   },
   {
-    "id": "origins-162a/298",
+    "id": "origins-162a",
     "number": "162a/298",
     "code": "162a/298",
     "name": "Miss Fortune - Captain (Alternate Art)",
@@ -6460,7 +6460,7 @@
     "modifiedOn": "2025-09-09T19:19:03.957"
   },
   {
-    "id": "origins-163/298",
+    "id": "origins-163",
     "number": "163/298",
     "code": "163/298",
     "name": "Seal of Strength",
@@ -6494,7 +6494,7 @@
     "modifiedOn": "2025-09-09T19:19:14.183"
   },
   {
-    "id": "origins-164/298",
+    "id": "origins-164",
     "number": "164/298",
     "code": "164/298",
     "name": "Sett - Brawler",
@@ -6528,7 +6528,7 @@
     "modifiedOn": "2025-09-09T19:19:24.693"
   },
   {
-    "id": "origins-164a/298",
+    "id": "origins-164a",
     "number": "164a/298",
     "code": "164a/298",
     "name": "Sett - Brawler (Alternate Art)",
@@ -6562,7 +6562,7 @@
     "modifiedOn": "2025-09-09T19:19:36.237"
   },
   {
-    "id": "origins-165/298",
+    "id": "origins-165",
     "number": "165/298",
     "code": "165/298",
     "name": "Cemetery Attendant",
@@ -6596,7 +6596,7 @@
     "modifiedOn": "2025-09-09T19:19:46.37"
   },
   {
-    "id": "origins-166/298",
+    "id": "origins-166",
     "number": "166/298",
     "code": "166/298",
     "name": "Chaos Rune",
@@ -6630,7 +6630,7 @@
     "modifiedOn": "2025-09-09T19:19:56.69"
   },
   {
-    "id": "origins-166a/298",
+    "id": "origins-166a",
     "number": "166a/298",
     "code": "166a/298",
     "name": "Chaos Rune (Alternate Art)",
@@ -6664,7 +6664,7 @@
     "modifiedOn": "2025-09-09T19:20:06.857"
   },
   {
-    "id": "origins-167/298",
+    "id": "origins-167",
     "number": "167/298",
     "code": "167/298",
     "name": "Ember Monk",
@@ -6698,7 +6698,7 @@
     "modifiedOn": "2025-09-09T19:20:17.4"
   },
   {
-    "id": "origins-168/298",
+    "id": "origins-168",
     "number": "168/298",
     "code": "168/298",
     "name": "Fight or Flight",
@@ -6732,7 +6732,7 @@
     "modifiedOn": "2025-09-09T19:20:29.52"
   },
   {
-    "id": "origins-169/298",
+    "id": "origins-169",
     "number": "169/298",
     "code": "169/298",
     "name": "Gust",
@@ -6766,7 +6766,7 @@
     "modifiedOn": "2025-09-09T19:20:37.857"
   },
   {
-    "id": "origins-170/298",
+    "id": "origins-170",
     "number": "170/298",
     "code": "170/298",
     "name": "Morbid Return",
@@ -6800,7 +6800,7 @@
     "modifiedOn": "2025-09-09T19:20:47.357"
   },
   {
-    "id": "origins-171/298",
+    "id": "origins-171",
     "number": "171/298",
     "code": "171/298",
     "name": "Mystic Poro",
@@ -6834,7 +6834,7 @@
     "modifiedOn": "2025-09-09T19:20:55.987"
   },
   {
-    "id": "origins-172/298",
+    "id": "origins-172",
     "number": "172/298",
     "code": "172/298",
     "name": "Rebuke",
@@ -6868,7 +6868,7 @@
     "modifiedOn": "2025-09-09T19:21:05.643"
   },
   {
-    "id": "origins-173/298",
+    "id": "origins-173",
     "number": "173/298",
     "code": "173/298",
     "name": "Ride The Wind",
@@ -6902,7 +6902,7 @@
     "modifiedOn": "2025-09-09T19:21:14.62"
   },
   {
-    "id": "origins-174/298",
+    "id": "origins-174",
     "number": "174/298",
     "code": "174/298",
     "name": "Sai Scout",
@@ -6936,7 +6936,7 @@
     "modifiedOn": "2025-09-09T19:21:24.437"
   },
   {
-    "id": "origins-175/298",
+    "id": "origins-175",
     "number": "175/298",
     "code": "175/298",
     "name": "Shipyard Skulker",
@@ -6970,7 +6970,7 @@
     "modifiedOn": "2025-09-09T19:21:33.8"
   },
   {
-    "id": "origins-176/298",
+    "id": "origins-176",
     "number": "176/298",
     "code": "176/298",
     "name": "Sneaky Deckhand",
@@ -7004,7 +7004,7 @@
     "modifiedOn": "2025-09-09T19:21:45.05"
   },
   {
-    "id": "origins-177/298",
+    "id": "origins-177",
     "number": "177/298",
     "code": "177/298",
     "name": "Stealthy Pursuer",
@@ -7038,7 +7038,7 @@
     "modifiedOn": "2025-09-09T19:21:55.267"
   },
   {
-    "id": "origins-178/298",
+    "id": "origins-178",
     "number": "178/298",
     "code": "178/298",
     "name": "Undercover Agent",
@@ -7072,7 +7072,7 @@
     "modifiedOn": "2025-09-09T19:22:05.963"
   },
   {
-    "id": "origins-179/298",
+    "id": "origins-179",
     "number": "179/298",
     "code": "179/298",
     "name": "Acceptable Losses",
@@ -7106,7 +7106,7 @@
     "modifiedOn": "2025-09-09T19:22:16.513"
   },
   {
-    "id": "origins-180/298",
+    "id": "origins-180",
     "number": "180/298",
     "code": "180/298",
     "name": "Fading Memories",
@@ -7140,7 +7140,7 @@
     "modifiedOn": "2025-09-09T19:22:27.907"
   },
   {
-    "id": "origins-181/298",
+    "id": "origins-181",
     "number": "181/298",
     "code": "181/298",
     "name": "Pack of Wonders",
@@ -7174,7 +7174,7 @@
     "modifiedOn": "2025-09-09T19:23:36.39"
   },
   {
-    "id": "origins-182/298",
+    "id": "origins-182",
     "number": "182/298",
     "code": "182/298",
     "name": "Scrapheap",
@@ -7208,7 +7208,7 @@
     "modifiedOn": "2025-09-09T19:23:45.217"
   },
   {
-    "id": "origins-183/298",
+    "id": "origins-183",
     "number": "183/298",
     "code": "183/298",
     "name": "Stacked Deck",
@@ -7242,7 +7242,7 @@
     "modifiedOn": "2025-09-09T19:23:54.3"
   },
   {
-    "id": "origins-184/298",
+    "id": "origins-184",
     "number": "184/298",
     "code": "184/298",
     "name": "The Syren",
@@ -7276,7 +7276,7 @@
     "modifiedOn": "2025-09-09T19:24:03.143"
   },
   {
-    "id": "origins-185/298",
+    "id": "origins-185",
     "number": "185/298",
     "code": "185/298",
     "name": "Traveling Merchant",
@@ -7310,7 +7310,7 @@
     "modifiedOn": "2025-09-09T19:24:11.317"
   },
   {
-    "id": "origins-186/298",
+    "id": "origins-186",
     "number": "186/298",
     "code": "186/298",
     "name": "Treasure Trove",
@@ -7344,7 +7344,7 @@
     "modifiedOn": "2025-09-09T19:24:20.653"
   },
   {
-    "id": "origins-187/298",
+    "id": "origins-187",
     "number": "187/298",
     "code": "187/298",
     "name": "Whirlwind",
@@ -7378,7 +7378,7 @@
     "modifiedOn": "2025-09-09T19:24:29.633"
   },
   {
-    "id": "origins-188/298",
+    "id": "origins-188",
     "number": "188/298",
     "code": "188/298",
     "name": "Zaunite Bouncer",
@@ -7412,7 +7412,7 @@
     "modifiedOn": "2025-09-09T19:24:43.683"
   },
   {
-    "id": "origins-189/298",
+    "id": "origins-189",
     "number": "189/298",
     "code": "189/298",
     "name": "Kayn - Unleashed",
@@ -7446,7 +7446,7 @@
     "modifiedOn": "2025-09-09T19:24:53.12"
   },
   {
-    "id": "origins-190/298",
+    "id": "origins-190",
     "number": "190/298",
     "code": "190/298",
     "name": "Kog'Maw - Caustic",
@@ -7480,7 +7480,7 @@
     "modifiedOn": "2025-09-09T19:25:01.42"
   },
   {
-    "id": "origins-191/298",
+    "id": "origins-191",
     "number": "191/298",
     "code": "191/298",
     "name": "Maddened Marauder",
@@ -7514,7 +7514,7 @@
     "modifiedOn": "2025-09-09T19:25:10.843"
   },
   {
-    "id": "origins-192/298",
+    "id": "origins-192",
     "number": "192/298",
     "code": "192/298",
     "name": "Mindsplitter",
@@ -7548,7 +7548,7 @@
     "modifiedOn": "2025-09-09T19:25:19.923"
   },
   {
-    "id": "origins-193/298",
+    "id": "origins-193",
     "number": "193/298",
     "code": "193/298",
     "name": "Miss Fortune - Buccaneer",
@@ -7582,7 +7582,7 @@
     "modifiedOn": "2025-09-09T19:25:28.68"
   },
   {
-    "id": "origins-193a/298",
+    "id": "origins-193a",
     "number": "193a/298",
     "code": "193a/298",
     "name": "Miss Fortune - Buccaneer (Alternate Art)",
@@ -7616,7 +7616,7 @@
     "modifiedOn": "2025-09-09T19:25:37.967"
   },
   {
-    "id": "origins-194/298",
+    "id": "origins-194",
     "number": "194/298",
     "code": "194/298",
     "name": "Nocturne - Horrifying",
@@ -7650,7 +7650,7 @@
     "modifiedOn": "2025-09-09T19:25:48.03"
   },
   {
-    "id": "origins-195/298",
+    "id": "origins-195",
     "number": "195/298",
     "code": "195/298",
     "name": "Rhasa the Sunderer",
@@ -7684,7 +7684,7 @@
     "modifiedOn": "2025-09-09T19:26:00.243"
   },
   {
-    "id": "origins-196/298",
+    "id": "origins-196",
     "number": "196/298",
     "code": "196/298",
     "name": "Soulgorger",
@@ -7718,7 +7718,7 @@
     "modifiedOn": "2025-09-09T19:26:09.803"
   },
   {
-    "id": "origins-197/298",
+    "id": "origins-197",
     "number": "197/298",
     "code": "197/298",
     "name": "Teemo - Scout",
@@ -7752,7 +7752,7 @@
     "modifiedOn": "2025-09-09T19:26:21.61"
   },
   {
-    "id": "origins-197a/298",
+    "id": "origins-197a",
     "number": "197a/298",
     "code": "197a/298",
     "name": "Teemo - Scout (Alternate Art)",
@@ -7786,7 +7786,7 @@
     "modifiedOn": "2025-09-09T19:26:32.153"
   },
   {
-    "id": "origins-198/298",
+    "id": "origins-198",
     "number": "198/298",
     "code": "198/298",
     "name": "The Harrowing",
@@ -7820,7 +7820,7 @@
     "modifiedOn": "2025-09-09T19:26:43.717"
   },
   {
-    "id": "origins-199/298",
+    "id": "origins-199",
     "number": "199/298",
     "code": "199/298",
     "name": "Tideturner",
@@ -7854,7 +7854,7 @@
     "modifiedOn": "2025-09-09T19:26:55.113"
   },
   {
-    "id": "origins-200/298",
+    "id": "origins-200",
     "number": "200/298",
     "code": "200/298",
     "name": "Twisted Fate - Gambler",
@@ -7888,7 +7888,7 @@
     "modifiedOn": "2025-09-09T19:27:07.817"
   },
   {
-    "id": "origins-201/298",
+    "id": "origins-201",
     "number": "201/298",
     "code": "201/298",
     "name": "Invert Timeline",
@@ -7922,7 +7922,7 @@
     "modifiedOn": "2025-09-09T19:28:14.07"
   },
   {
-    "id": "origins-202/298",
+    "id": "origins-202",
     "number": "202/298",
     "code": "202/298",
     "name": "Jinx - Rebel",
@@ -7956,7 +7956,7 @@
     "modifiedOn": "2025-09-09T19:28:23.92"
   },
   {
-    "id": "origins-202a/298",
+    "id": "origins-202a",
     "number": "202a/298",
     "code": "202a/298",
     "name": "Jinx - Rebel (Alternate Art)",
@@ -7990,7 +7990,7 @@
     "modifiedOn": "2025-09-09T19:28:32.737"
   },
   {
-    "id": "origins-203/298",
+    "id": "origins-203",
     "number": "203/298",
     "code": "203/298",
     "name": "Possession",
@@ -8024,7 +8024,7 @@
     "modifiedOn": "2025-09-09T19:28:41.07"
   },
   {
-    "id": "origins-204/298",
+    "id": "origins-204",
     "number": "204/298",
     "code": "204/298",
     "name": "Seal of Discord",
@@ -8058,7 +8058,7 @@
     "modifiedOn": "2025-09-09T19:28:52.1"
   },
   {
-    "id": "origins-205/298",
+    "id": "origins-205",
     "number": "205/298",
     "code": "205/298",
     "name": "Yasuo - Windrider",
@@ -8092,7 +8092,7 @@
     "modifiedOn": "2025-09-09T19:29:00.757"
   },
   {
-    "id": "origins-205a/298",
+    "id": "origins-205a",
     "number": "205a/298",
     "code": "205a/298",
     "name": "Yasuo - Windrider (Alternate Art)",
@@ -8126,7 +8126,7 @@
     "modifiedOn": "2025-09-09T19:29:11.173"
   },
   {
-    "id": "origins-206/298",
+    "id": "origins-206",
     "number": "206/298",
     "code": "206/298",
     "name": "Back to Back",
@@ -8160,7 +8160,7 @@
     "modifiedOn": "2025-09-09T19:29:20.833"
   },
   {
-    "id": "origins-207/298",
+    "id": "origins-207",
     "number": "207/298",
     "code": "207/298",
     "name": "Call to Glory",
@@ -8194,7 +8194,7 @@
     "modifiedOn": "2025-09-09T19:29:29.367"
   },
   {
-    "id": "origins-208/298",
+    "id": "origins-208",
     "number": "208/298",
     "code": "208/298",
     "name": "Cruel Patron",
@@ -8228,7 +8228,7 @@
     "modifiedOn": "2025-09-09T19:29:37.6"
   },
   {
-    "id": "origins-209/298",
+    "id": "origins-209",
     "number": "209/298",
     "code": "209/298",
     "name": "Cull the Weak",
@@ -8262,7 +8262,7 @@
     "modifiedOn": "2025-09-09T19:29:46.447"
   },
   {
-    "id": "origins-210/298",
+    "id": "origins-210",
     "number": "210/298",
     "code": "210/298",
     "name": "Daring Poro",
@@ -8296,7 +8296,7 @@
     "modifiedOn": "2025-09-09T19:29:58.697"
   },
   {
-    "id": "origins-211/298",
+    "id": "origins-211",
     "number": "211/298",
     "code": "211/298",
     "name": "Faithful Manufactor",
@@ -8330,7 +8330,7 @@
     "modifiedOn": "2025-09-09T19:30:11.597"
   },
   {
-    "id": "origins-212/298",
+    "id": "origins-212",
     "number": "212/298",
     "code": "212/298",
     "name": "Forge of the Future",
@@ -8364,7 +8364,7 @@
     "modifiedOn": "2025-09-09T19:31:18.943"
   },
   {
-    "id": "origins-213/298",
+    "id": "origins-213",
     "number": "213/298",
     "code": "213/298",
     "name": "Hidden Blade",
@@ -8398,7 +8398,7 @@
     "modifiedOn": "2025-09-09T19:31:29.31"
   },
   {
-    "id": "origins-214/298",
+    "id": "origins-214",
     "number": "214/298",
     "code": "214/298",
     "name": "Order Rune",
@@ -8432,7 +8432,7 @@
     "modifiedOn": "2025-09-09T19:31:37.187"
   },
   {
-    "id": "origins-214a/298",
+    "id": "origins-214a",
     "number": "214a/298",
     "code": "214a/298",
     "name": "Order Rune (Alternate Art)",
@@ -8466,7 +8466,7 @@
     "modifiedOn": "2025-09-09T19:31:46.55"
   },
   {
-    "id": "origins-215/298",
+    "id": "origins-215",
     "number": "215/298",
     "code": "215/298",
     "name": "Petty Officer",
@@ -8500,7 +8500,7 @@
     "modifiedOn": "2025-09-09T19:31:56.563"
   },
   {
-    "id": "origins-216/298",
+    "id": "origins-216",
     "number": "216/298",
     "code": "216/298",
     "name": "Soaring Scout",
@@ -8534,7 +8534,7 @@
     "modifiedOn": "2025-09-09T19:32:05.49"
   },
   {
-    "id": "origins-217/298",
+    "id": "origins-217",
     "number": "217/298",
     "code": "217/298",
     "name": "Trifarian Gloryseeker",
@@ -8568,7 +8568,7 @@
     "modifiedOn": "2025-09-09T19:32:19"
   },
   {
-    "id": "origins-218/298",
+    "id": "origins-218",
     "number": "218/298",
     "code": "218/298",
     "name": "Vanguard Captain",
@@ -8602,7 +8602,7 @@
     "modifiedOn": "2025-09-09T19:32:28.113"
   },
   {
-    "id": "origins-219/298",
+    "id": "origins-219",
     "number": "219/298",
     "code": "219/298",
     "name": "Vanguard Sergeant",
@@ -8636,7 +8636,7 @@
     "modifiedOn": "2025-09-09T19:32:37.933"
   },
   {
-    "id": "origins-220/298",
+    "id": "origins-220",
     "number": "220/298",
     "code": "220/298",
     "name": "Facebreaker",
@@ -8670,7 +8670,7 @@
     "modifiedOn": "2025-09-09T19:32:48.363"
   },
   {
-    "id": "origins-221/298",
+    "id": "origins-221",
     "number": "221/298",
     "code": "221/298",
     "name": "Imperial Decree",
@@ -8704,7 +8704,7 @@
     "modifiedOn": "2025-09-09T19:33:53.62"
   },
   {
-    "id": "origins-222/298",
+    "id": "origins-222",
     "number": "222/298",
     "code": "222/298",
     "name": "Noxian Drummer",
@@ -8738,7 +8738,7 @@
     "modifiedOn": "2025-09-09T19:34:02.797"
   },
   {
-    "id": "origins-223/298",
+    "id": "origins-223",
     "number": "223/298",
     "code": "223/298",
     "name": "Peak Guardian",
@@ -8772,7 +8772,7 @@
     "modifiedOn": "2025-09-09T19:34:11.89"
   },
   {
-    "id": "origins-224/298",
+    "id": "origins-224",
     "number": "224/298",
     "code": "224/298",
     "name": "Salvage",
@@ -8806,7 +8806,7 @@
     "modifiedOn": "2025-09-09T19:34:22.513"
   },
   {
-    "id": "origins-225/298",
+    "id": "origins-225",
     "number": "225/298",
     "code": "225/298",
     "name": "Solari Chief",
@@ -8840,7 +8840,7 @@
     "modifiedOn": "2025-09-09T19:34:30.813"
   },
   {
-    "id": "origins-226/298",
+    "id": "origins-226",
     "number": "226/298",
     "code": "226/298",
     "name": "Spectral Matron",
@@ -8874,7 +8874,7 @@
     "modifiedOn": "2025-09-09T19:34:39.55"
   },
   {
-    "id": "origins-227/298",
+    "id": "origins-227",
     "number": "227/298",
     "code": "227/298",
     "name": "Symbol of the Solari",
@@ -8908,7 +8908,7 @@
     "modifiedOn": "2025-09-09T19:34:49.603"
   },
   {
-    "id": "origins-228/298",
+    "id": "origins-228",
     "number": "228/298",
     "code": "228/298",
     "name": "Vanguard Helm",
@@ -8942,7 +8942,7 @@
     "modifiedOn": "2025-09-09T19:34:58.977"
   },
   {
-    "id": "origins-229/298",
+    "id": "origins-229",
     "number": "229/298",
     "code": "229/298",
     "name": "Vengeance",
@@ -8976,7 +8976,7 @@
     "modifiedOn": "2025-09-09T19:35:08.167"
   },
   {
-    "id": "origins-230/298",
+    "id": "origins-230",
     "number": "230/298",
     "code": "230/298",
     "name": "Albus Ferros",
@@ -9010,7 +9010,7 @@
     "modifiedOn": "2025-09-09T19:35:18.077"
   },
   {
-    "id": "origins-231/298",
+    "id": "origins-231",
     "number": "231/298",
     "code": "231/298",
     "name": "Commander Ledros",
@@ -9044,7 +9044,7 @@
     "modifiedOn": "2025-09-09T19:35:28.21"
   },
   {
-    "id": "origins-232/298",
+    "id": "origins-232",
     "number": "232/298",
     "code": "232/298",
     "name": "Fiora - Victorious",
@@ -9078,7 +9078,7 @@
     "modifiedOn": "2025-09-09T19:35:37.687"
   },
   {
-    "id": "origins-233/298",
+    "id": "origins-233",
     "number": "233/298",
     "code": "233/298",
     "name": "Grand Strategem",
@@ -9112,7 +9112,7 @@
     "modifiedOn": "2025-09-09T19:35:50.987"
   },
   {
-    "id": "origins-234/298",
+    "id": "origins-234",
     "number": "234/298",
     "code": "234/298",
     "name": "Harnessed Dragon",
@@ -9146,7 +9146,7 @@
     "modifiedOn": "2025-09-09T19:35:59.957"
   },
   {
-    "id": "origins-235/298",
+    "id": "origins-235",
     "number": "235/298",
     "code": "235/298",
     "name": "Karma - Channeler",
@@ -9180,7 +9180,7 @@
     "modifiedOn": "2025-09-09T19:36:10.367"
   },
   {
-    "id": "origins-236/298",
+    "id": "origins-236",
     "number": "236/298",
     "code": "236/298",
     "name": "Karthus - Eternal",
@@ -9214,7 +9214,7 @@
     "modifiedOn": "2025-09-09T19:36:28.24"
   },
   {
-    "id": "origins-237/298",
+    "id": "origins-237",
     "number": "237/298",
     "code": "237/298",
     "name": "King's Edict",
@@ -9248,7 +9248,7 @@
     "modifiedOn": "2025-09-09T19:36:37.95"
   },
   {
-    "id": "origins-238/298",
+    "id": "origins-238",
     "number": "238/298",
     "code": "238/298",
     "name": "Leona - Determined",
@@ -9282,7 +9282,7 @@
     "modifiedOn": "2025-09-09T19:36:49.387"
   },
   {
-    "id": "origins-238a/298",
+    "id": "origins-238a",
     "number": "238a/298",
     "code": "238a/298",
     "name": "Leona - Determined (Alternate Art)",
@@ -9316,7 +9316,7 @@
     "modifiedOn": "2025-09-09T19:36:59.773"
   },
   {
-    "id": "origins-239/298",
+    "id": "origins-239",
     "number": "239/298",
     "code": "239/298",
     "name": "Machine Evangel",
@@ -9350,7 +9350,7 @@
     "modifiedOn": "2025-09-09T19:37:09.29"
   },
   {
-    "id": "origins-240/298",
+    "id": "origins-240",
     "number": "240/298",
     "code": "240/298",
     "name": "Sett - Kingpin",
@@ -9384,7 +9384,7 @@
     "modifiedOn": "2025-09-09T19:37:21.837"
   },
   {
-    "id": "origins-240a/298",
+    "id": "origins-240a",
     "number": "240a/298",
     "code": "240a/298",
     "name": "Sett - Kingpin (Alternate Art)",
@@ -9418,7 +9418,7 @@
     "modifiedOn": "2025-09-09T19:37:33.063"
   },
   {
-    "id": "origins-241/298",
+    "id": "origins-241",
     "number": "241/298",
     "code": "241/298",
     "name": "Shen - Kinkou",
@@ -9452,7 +9452,7 @@
     "modifiedOn": "2025-09-09T19:44:19.893"
   },
   {
-    "id": "origins-242/298",
+    "id": "origins-242",
     "number": "242/298",
     "code": "242/298",
     "name": "Baited Hook",
@@ -9486,7 +9486,7 @@
     "modifiedOn": "2025-09-09T19:44:30.963"
   },
   {
-    "id": "origins-243/298",
+    "id": "origins-243",
     "number": "243/298",
     "code": "243/298",
     "name": "Darius - Executioner",
@@ -9520,7 +9520,7 @@
     "modifiedOn": "2025-09-09T19:44:40.15"
   },
   {
-    "id": "origins-243a/298",
+    "id": "origins-243a",
     "number": "243a/298",
     "code": "243a/298",
     "name": "Darius - Executioner (Alternate Art)",
@@ -9554,7 +9554,7 @@
     "modifiedOn": "2025-09-09T19:44:50.863"
   },
   {
-    "id": "origins-244/298",
+    "id": "origins-244",
     "number": "244/298",
     "code": "244/298",
     "name": "Divine Judgment",
@@ -9588,7 +9588,7 @@
     "modifiedOn": "2025-09-09T19:44:59.423"
   },
   {
-    "id": "origins-245/298",
+    "id": "origins-245",
     "number": "245/298",
     "code": "245/298",
     "name": "Seal of Unity",
@@ -9622,7 +9622,7 @@
     "modifiedOn": "2025-09-09T19:45:07.99"
   },
   {
-    "id": "origins-246/298",
+    "id": "origins-246",
     "number": "246/298",
     "code": "246/298",
     "name": "Viktor - Leader",
@@ -9656,7 +9656,7 @@
     "modifiedOn": "2025-09-09T19:45:19.25"
   },
   {
-    "id": "origins-246a/298",
+    "id": "origins-246a",
     "number": "246a/298",
     "code": "246a/298",
     "name": "Viktor - Leader (Alternate Art)",
@@ -9690,7 +9690,7 @@
     "modifiedOn": "2025-09-09T19:45:30.647"
   },
   {
-    "id": "origins-247/298",
+    "id": "origins-247",
     "number": "247/298",
     "code": "247/298",
     "name": "Kai'Sa - Daughter of the Void",
@@ -9724,7 +9724,7 @@
     "modifiedOn": "2025-09-09T19:45:40.617"
   },
   {
-    "id": "origins-248/298",
+    "id": "origins-248",
     "number": "248/298",
     "code": "248/298",
     "name": "Icathian Rain",
@@ -9758,7 +9758,7 @@
     "modifiedOn": "2025-09-09T19:45:51.347"
   },
   {
-    "id": "origins-249/298",
+    "id": "origins-249",
     "number": "249/298",
     "code": "249/298",
     "name": "Volibear - Relentless Storm",
@@ -9792,7 +9792,7 @@
     "modifiedOn": "2025-09-09T19:46:01.047"
   },
   {
-    "id": "origins-250/298",
+    "id": "origins-250",
     "number": "250/298",
     "code": "250/298",
     "name": "Stormbringer",
@@ -9826,7 +9826,7 @@
     "modifiedOn": "2025-09-09T19:46:11.84"
   },
   {
-    "id": "origins-251/298",
+    "id": "origins-251",
     "number": "251/298",
     "code": "251/298",
     "name": "Jinx - Loose Cannon",
@@ -9860,7 +9860,7 @@
     "modifiedOn": "2025-09-09T19:46:21.86"
   },
   {
-    "id": "origins-252/298",
+    "id": "origins-252",
     "number": "252/298",
     "code": "252/298",
     "name": "Super Mega Death Rocket!",
@@ -9894,7 +9894,7 @@
     "modifiedOn": "2025-09-09T19:46:33.417"
   },
   {
-    "id": "origins-253/298",
+    "id": "origins-253",
     "number": "253/298",
     "code": "253/298",
     "name": "Darius - Hand of Noxus",
@@ -9928,7 +9928,7 @@
     "modifiedOn": "2025-09-09T19:46:43.637"
   },
   {
-    "id": "origins-254/298",
+    "id": "origins-254",
     "number": "254/298",
     "code": "254/298",
     "name": "Noxian Guillotine",
@@ -9962,7 +9962,7 @@
     "modifiedOn": "2025-09-09T19:46:57.183"
   },
   {
-    "id": "origins-255/298",
+    "id": "origins-255",
     "number": "255/298",
     "code": "255/298",
     "name": "Ahri - Nine-Tailed Fox",
@@ -9996,7 +9996,7 @@
     "modifiedOn": "2025-09-09T19:47:41.12"
   },
   {
-    "id": "origins-256/298",
+    "id": "origins-256",
     "number": "256/298",
     "code": "256/298",
     "name": "Fox-Fire",
@@ -10030,7 +10030,7 @@
     "modifiedOn": "2025-09-09T19:47:53.343"
   },
   {
-    "id": "origins-257/298",
+    "id": "origins-257",
     "number": "257/298",
     "code": "257/298",
     "name": "Lee Sin - Blind Monk",
@@ -10064,7 +10064,7 @@
     "modifiedOn": "2025-09-09T19:48:03.887"
   },
   {
-    "id": "origins-258/298",
+    "id": "origins-258",
     "number": "258/298",
     "code": "258/298",
     "name": "Dragon's Rage",
@@ -10098,7 +10098,7 @@
     "modifiedOn": "2025-09-09T19:49:09.13"
   },
   {
-    "id": "origins-259/298",
+    "id": "origins-259",
     "number": "259/298",
     "code": "259/298",
     "name": "Yasuo - Unforgiven",
@@ -10132,7 +10132,7 @@
     "modifiedOn": "2025-09-09T19:49:18.97"
   },
   {
-    "id": "origins-260/298",
+    "id": "origins-260",
     "number": "260/298",
     "code": "260/298",
     "name": "Last Breath",
@@ -10166,7 +10166,7 @@
     "modifiedOn": "2025-09-09T19:49:31.817"
   },
   {
-    "id": "origins-261/298",
+    "id": "origins-261",
     "number": "261/298",
     "code": "261/298",
     "name": "Leona - Radiant Dawn",
@@ -10200,7 +10200,7 @@
     "modifiedOn": "2025-09-09T19:50:23.83"
   },
   {
-    "id": "origins-262/298",
+    "id": "origins-262",
     "number": "262/298",
     "code": "262/298",
     "name": "Zenith Blade",
@@ -10234,7 +10234,7 @@
     "modifiedOn": "2025-09-09T19:50:55.223"
   },
   {
-    "id": "origins-263/298",
+    "id": "origins-263",
     "number": "263/298",
     "code": "263/298",
     "name": "Teemo - Swift Scout",
@@ -10268,7 +10268,7 @@
     "modifiedOn": "2025-09-09T19:51:04.343"
   },
   {
-    "id": "origins-264/298",
+    "id": "origins-264",
     "number": "264/298",
     "code": "264/298",
     "name": "Guerilla Warfare",
@@ -10302,7 +10302,7 @@
     "modifiedOn": "2025-09-09T19:51:13.647"
   },
   {
-    "id": "origins-265/298",
+    "id": "origins-265",
     "number": "265/298",
     "code": "265/298",
     "name": "Viktor - Herald of the Arcane",
@@ -10336,7 +10336,7 @@
     "modifiedOn": "2025-09-09T19:51:23.217"
   },
   {
-    "id": "origins-266/298",
+    "id": "origins-266",
     "number": "266/298",
     "code": "266/298",
     "name": "Siphon Power",
@@ -10370,7 +10370,7 @@
     "modifiedOn": "2025-09-09T19:51:33.36"
   },
   {
-    "id": "origins-267/298",
+    "id": "origins-267",
     "number": "267/298",
     "code": "267/298",
     "name": "Miss Fortune - Bounty Hunter",
@@ -10404,7 +10404,7 @@
     "modifiedOn": "2025-09-09T19:51:44.737"
   },
   {
-    "id": "origins-268/298",
+    "id": "origins-268",
     "number": "268/298",
     "code": "268/298",
     "name": "Bullet Time",
@@ -10438,7 +10438,7 @@
     "modifiedOn": "2025-09-09T19:51:55.75"
   },
   {
-    "id": "origins-269/298",
+    "id": "origins-269",
     "number": "269/298",
     "code": "269/298",
     "name": "Sett - The Boss",
@@ -10472,7 +10472,7 @@
     "modifiedOn": "2025-09-09T19:52:05.677"
   },
   {
-    "id": "origins-270/298",
+    "id": "origins-270",
     "number": "270/298",
     "code": "270/298",
     "name": "Showstopper",
@@ -10506,7 +10506,7 @@
     "modifiedOn": "2025-09-09T19:52:15.26"
   },
   {
-    "id": "origins-275/298",
+    "id": "origins-275",
     "number": "275/298",
     "code": "275/298",
     "name": "Altar to Unity",
@@ -10540,7 +10540,7 @@
     "modifiedOn": "2025-09-09T19:53:56.9"
   },
   {
-    "id": "origins-276/298",
+    "id": "origins-276",
     "number": "276/298",
     "code": "276/298",
     "name": "Aspirant's Climb",
@@ -10574,7 +10574,7 @@
     "modifiedOn": "2025-09-09T19:54:05.69"
   },
   {
-    "id": "origins-277/298",
+    "id": "origins-277",
     "number": "277/298",
     "code": "277/298",
     "name": "Back-Alley Bar",
@@ -10608,7 +10608,7 @@
     "modifiedOn": "2025-09-09T19:54:15.023"
   },
   {
-    "id": "origins-278/298",
+    "id": "origins-278",
     "number": "278/298",
     "code": "278/298",
     "name": "Bandle Tree",
@@ -10642,7 +10642,7 @@
     "modifiedOn": "2025-09-09T19:54:24.633"
   },
   {
-    "id": "origins-279/298",
+    "id": "origins-279",
     "number": "279/298",
     "code": "279/298",
     "name": "Fortified Position",
@@ -10676,7 +10676,7 @@
     "modifiedOn": "2025-09-09T19:54:36.447"
   },
   {
-    "id": "origins-280/298",
+    "id": "origins-280",
     "number": "280/298",
     "code": "280/298",
     "name": "Grove of the God-Willow",
@@ -10710,7 +10710,7 @@
     "modifiedOn": "2025-09-09T19:54:48.063"
   },
   {
-    "id": "origins-281/298",
+    "id": "origins-281",
     "number": "281/298",
     "code": "281/298",
     "name": "Hallowed Tomb",
@@ -10744,7 +10744,7 @@
     "modifiedOn": "2025-09-09T19:55:54.81"
   },
   {
-    "id": "origins-282/298",
+    "id": "origins-282",
     "number": "282/298",
     "code": "282/298",
     "name": "Monastery of Hirana",
@@ -10778,7 +10778,7 @@
     "modifiedOn": "2025-09-09T19:56:03.597"
   },
   {
-    "id": "origins-283/298",
+    "id": "origins-283",
     "number": "283/298",
     "code": "283/298",
     "name": "Navori Fighting Pit",
@@ -10812,7 +10812,7 @@
     "modifiedOn": "2025-09-09T19:56:12.317"
   },
   {
-    "id": "origins-284/298",
+    "id": "origins-284",
     "number": "284/298",
     "code": "284/298",
     "name": "Obelisk of Power",
@@ -10846,7 +10846,7 @@
     "modifiedOn": "2025-09-09T19:56:21.127"
   },
   {
-    "id": "origins-285/298",
+    "id": "origins-285",
     "number": "285/298",
     "code": "285/298",
     "name": "Reaver's Row",
@@ -10880,7 +10880,7 @@
     "modifiedOn": "2025-09-09T19:56:30.79"
   },
   {
-    "id": "origins-286/298",
+    "id": "origins-286",
     "number": "286/298",
     "code": "286/298",
     "name": "Reckoner's Arena",
@@ -10914,7 +10914,7 @@
     "modifiedOn": "2025-09-09T19:56:40.433"
   },
   {
-    "id": "origins-287/298",
+    "id": "origins-287",
     "number": "287/298",
     "code": "287/298",
     "name": "Sigil of the Storm",
@@ -10948,7 +10948,7 @@
     "modifiedOn": "2025-09-09T19:56:50.397"
   },
   {
-    "id": "origins-288/298",
+    "id": "origins-288",
     "number": "288/298",
     "code": "288/298",
     "name": "Startipped Peak",
@@ -10982,7 +10982,7 @@
     "modifiedOn": "2025-09-09T19:56:59.83"
   },
   {
-    "id": "origins-289/298",
+    "id": "origins-289",
     "number": "289/298",
     "code": "289/298",
     "name": "Targon's Peak",
@@ -11016,7 +11016,7 @@
     "modifiedOn": "2025-09-09T19:57:09.957"
   },
   {
-    "id": "origins-290/298",
+    "id": "origins-290",
     "number": "290/298",
     "code": "290/298",
     "name": "The Arena's Greatest",
@@ -11050,7 +11050,7 @@
     "modifiedOn": "2025-09-09T19:57:20.133"
   },
   {
-    "id": "origins-291/298",
+    "id": "origins-291",
     "number": "291/298",
     "code": "291/298",
     "name": "The Candlelit Sanctum",
@@ -11084,7 +11084,7 @@
     "modifiedOn": "2025-09-09T19:57:34.807"
   },
   {
-    "id": "origins-292/298",
+    "id": "origins-292",
     "number": "292/298",
     "code": "292/298",
     "name": "The Dreaming Tree",
@@ -11118,7 +11118,7 @@
     "modifiedOn": "2025-09-09T19:57:43.37"
   },
   {
-    "id": "origins-293/298",
+    "id": "origins-293",
     "number": "293/298",
     "code": "293/298",
     "name": "The Grand Plaza",
@@ -11152,7 +11152,7 @@
     "modifiedOn": "2025-09-09T19:57:59.773"
   },
   {
-    "id": "origins-294/298",
+    "id": "origins-294",
     "number": "294/298",
     "code": "294/298",
     "name": "Trifarian War Camp",
@@ -11186,7 +11186,7 @@
     "modifiedOn": "2025-09-09T19:58:12.52"
   },
   {
-    "id": "origins-295/298",
+    "id": "origins-295",
     "number": "295/298",
     "code": "295/298",
     "name": "Vilemaw's Lair",
@@ -11220,7 +11220,7 @@
     "modifiedOn": "2025-09-09T19:58:23.653"
   },
   {
-    "id": "origins-296/298",
+    "id": "origins-296",
     "number": "296/298",
     "code": "296/298",
     "name": "Void Gate",
@@ -11254,7 +11254,7 @@
     "modifiedOn": "2025-09-09T19:58:37.787"
   },
   {
-    "id": "origins-297/298",
+    "id": "origins-297",
     "number": "297/298",
     "code": "297/298",
     "name": "Windswept Hillock",
@@ -11288,7 +11288,7 @@
     "modifiedOn": "2025-09-09T19:58:47.517"
   },
   {
-    "id": "origins-298/298",
+    "id": "origins-298",
     "number": "298/298",
     "code": "298/298",
     "name": "Zaun Warrens",
@@ -11322,7 +11322,7 @@
     "modifiedOn": "2025-09-09T19:58:59.463"
   },
   {
-    "id": "origins-299/298",
+    "id": "origins-299",
     "number": "299/298",
     "code": "299/298",
     "name": "Kai'Sa - Daughter of the Void (Overnumbered)",
@@ -11356,7 +11356,7 @@
     "modifiedOn": "2025-09-09T17:53:15.143"
   },
   {
-    "id": "origins-299*/298",
+    "id": "origins-299*",
     "number": "299*/298",
     "code": "299*/298",
     "name": "Kai'Sa - Daughter of the Void (Alternate Art)",
@@ -11390,7 +11390,7 @@
     "modifiedOn": "2025-09-09T17:53:15.353"
   },
   {
-    "id": "origins-300/298",
+    "id": "origins-300",
     "number": "300/298",
     "code": "300/298",
     "name": "Volibear - Relentless Storm (Overnumbered)",
@@ -11424,7 +11424,7 @@
     "modifiedOn": "2025-09-09T17:53:15.557"
   },
   {
-    "id": "origins-300*/298",
+    "id": "origins-300*",
     "number": "300*/298",
     "code": "300*/298",
     "name": "Volibear - Relentless Storm (Alternate Art)",
@@ -11458,7 +11458,7 @@
     "modifiedOn": "2025-09-09T17:53:15.763"
   },
   {
-    "id": "origins-301/298",
+    "id": "origins-301",
     "number": "301/298",
     "code": "301/298",
     "name": "Jinx - Loose Cannon (Overnumbered)",
@@ -11492,7 +11492,7 @@
     "modifiedOn": "2025-09-09T17:53:15.967"
   },
   {
-    "id": "origins-301*/298",
+    "id": "origins-301*",
     "number": "301*/298",
     "code": "301*/298",
     "name": "Jinx - Loose Cannon (Alternate Art)",
@@ -11526,7 +11526,7 @@
     "modifiedOn": "2025-09-09T17:53:16.153"
   },
   {
-    "id": "origins-302/298",
+    "id": "origins-302",
     "number": "302/298",
     "code": "302/298",
     "name": "Darius - Hand of Noxus (Overnumbered)",
@@ -11560,7 +11560,7 @@
     "modifiedOn": "2025-09-09T17:53:16.367"
   },
   {
-    "id": "origins-302*/298",
+    "id": "origins-302*",
     "number": "302*/298",
     "code": "302*/298",
     "name": "Darius - Hand of Noxus (Alternate Art)",
@@ -11594,7 +11594,7 @@
     "modifiedOn": "2025-09-09T17:53:16.57"
   },
   {
-    "id": "origins-303/298",
+    "id": "origins-303",
     "number": "303/298",
     "code": "303/298",
     "name": "Ahri - Nine-Tailed Fox (Overnumbered)",
@@ -11628,7 +11628,7 @@
     "modifiedOn": "2025-09-09T17:53:16.79"
   },
   {
-    "id": "origins-303*/298",
+    "id": "origins-303*",
     "number": "303*/298",
     "code": "303*/298",
     "name": "Ahri - Nine-Tailed Fox (Alternate Art)",
@@ -11662,7 +11662,7 @@
     "modifiedOn": "2025-09-09T17:53:16.993"
   },
   {
-    "id": "origins-304/298",
+    "id": "origins-304",
     "number": "304/298",
     "code": "304/298",
     "name": "Lee Sin - Blind Monk (Overnumbered)",
@@ -11696,7 +11696,7 @@
     "modifiedOn": "2025-09-09T17:53:17.2"
   },
   {
-    "id": "origins-304*/298",
+    "id": "origins-304*",
     "number": "304*/298",
     "code": "304*/298",
     "name": "Lee Sin - Blind Monk (Alternate Art)",
@@ -11730,7 +11730,7 @@
     "modifiedOn": "2025-09-09T17:53:17.407"
   },
   {
-    "id": "origins-305/298",
+    "id": "origins-305",
     "number": "305/298",
     "code": "305/298",
     "name": "Yasuo - Unforgiven (Overnumbered)",
@@ -11764,7 +11764,7 @@
     "modifiedOn": "2025-09-09T17:53:17.593"
   },
   {
-    "id": "origins-305*/298",
+    "id": "origins-305*",
     "number": "305*/298",
     "code": "305*/298",
     "name": "Yasuo - Unforgiven (Alternate Art)",
@@ -11798,7 +11798,7 @@
     "modifiedOn": "2025-09-09T17:53:17.817"
   },
   {
-    "id": "origins-306/298",
+    "id": "origins-306",
     "number": "306/298",
     "code": "306/298",
     "name": "Leona - Radiant Dawn (Overnumbered)",
@@ -11832,7 +11832,7 @@
     "modifiedOn": "2025-09-09T17:53:18.037"
   },
   {
-    "id": "origins-306*/298",
+    "id": "origins-306*",
     "number": "306*/298",
     "code": "306*/298",
     "name": "Leona - Radiant Dawn (Alternate Art)",
@@ -11866,7 +11866,7 @@
     "modifiedOn": "2025-09-09T17:53:18.24"
   },
   {
-    "id": "origins-307/298",
+    "id": "origins-307",
     "number": "307/298",
     "code": "307/298",
     "name": "Teemo - Swift Scout (Overnumbered)",
@@ -11900,7 +11900,7 @@
     "modifiedOn": "2025-09-09T17:53:18.443"
   },
   {
-    "id": "origins-307*/298",
+    "id": "origins-307*",
     "number": "307*/298",
     "code": "307*/298",
     "name": "Teemo - Swift Scout (Alternate Art)",
@@ -11934,7 +11934,7 @@
     "modifiedOn": "2025-09-09T17:53:18.647"
   },
   {
-    "id": "origins-308/298",
+    "id": "origins-308",
     "number": "308/298",
     "code": "308/298",
     "name": "Viktor - Herald of the Arcane (Overnumbered)",
@@ -11968,7 +11968,7 @@
     "modifiedOn": "2025-09-09T17:53:18.85"
   },
   {
-    "id": "origins-308*/298",
+    "id": "origins-308*",
     "number": "308*/298",
     "code": "308*/298",
     "name": "Viktor - Herald of the Arcane (Alternate Art)",
@@ -12002,7 +12002,7 @@
     "modifiedOn": "2025-09-09T17:53:19.057"
   },
   {
-    "id": "origins-309/298",
+    "id": "origins-309",
     "number": "309/298",
     "code": "309/298",
     "name": "Miss Fortune - Bounty Hunter (Overnumbered)",
@@ -12036,7 +12036,7 @@
     "modifiedOn": "2025-09-09T17:53:19.257"
   },
   {
-    "id": "origins-309*/298",
+    "id": "origins-309*",
     "number": "309*/298",
     "code": "309*/298",
     "name": "Miss Fortune - Bounty Hunter (Alternate Art)",
@@ -12070,7 +12070,7 @@
     "modifiedOn": "2025-09-09T17:53:19.463"
   },
   {
-    "id": "origins-310/298",
+    "id": "origins-310",
     "number": "310/298",
     "code": "310/298",
     "name": "Sett - The Boss (Overnumbered)",
@@ -12104,7 +12104,7 @@
     "modifiedOn": "2025-09-09T17:53:20.147"
   },
   {
-    "id": "origins-310*/298",
+    "id": "origins-310*",
     "number": "310*/298",
     "code": "310*/298",
     "name": "Sett - The Boss (Alternate Art)",
@@ -12172,7 +12172,7 @@
     "modifiedOn": "2025-09-09T18:19:43.303"
   },
   {
-    "id": "origins-117a/298",
+    "id": "origins-117a",
     "number": "117a/298",
     "code": "117a/298",
     "name": "Viktor - Innovator (Alternate Art)",
@@ -12206,7 +12206,7 @@
     "modifiedOn": "2025-09-09T18:57:16.143"
   },
   {
-    "id": "origins-119a/298",
+    "id": "origins-119a",
     "number": "119a/298",
     "code": "119a/298",
     "name": "Ahri - Inquisitive (Alternate Art)",
