@@ -18,5 +18,15 @@
     "tcgplayer": {
       "group": 24439
     }
+  },
+  {
+    "id": "spiritforged",
+    "name": "Spiritforged",
+    "total": 315,
+    "releaseDate": "2026-02-13",
+    "description": "",
+    "tcgplayer": {
+      "group": 24519
+    }
   }
 ]
